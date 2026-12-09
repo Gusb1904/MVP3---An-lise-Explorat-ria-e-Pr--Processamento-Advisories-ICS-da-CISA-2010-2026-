@@ -33,7 +33,7 @@ Para executar localmente: `pip install -r requirements.txt` e depois rode o note
 5. Pré-processamento e decisões **D1–D4** (deduplicação, severidade CVSS v2→v3, score ausente, setores multivalorados), cada uma com comparação de alternativas
 6. Relações e respostas às perguntas (**D5**, recorte temporal)
 7. Preparação para uso preditivo futuro (**D6**, divisão temporal e transformações ajustadas só no treino)
-8. Conclusões · 9. Referências · 10. Declaração de uso de IA · 11. Checklist
+8. Conclusões · 9. Referências · 10. Checklist
 
 ## Estrutura do repositório
 ```
@@ -48,5 +48,3 @@ Para executar localmente: `pip install -r requirements.txt` e depois rode o note
 ## Dependências
 Python 3.10+, numpy, pandas, matplotlib, seaborn, scipy e scikit-learn (versões em `requirements.txt`). Testado com pandas 3.0.5 / scikit-learn 1.9.1 e com o conjunto padrão do Colab (pandas 2.2.2 / scikit-learn 1.6.1).
 
-## Uso de IA
-Desenvolvido com apoio do Claude (Anthropic). Os detalhes estão na seção 10 do notebook.
